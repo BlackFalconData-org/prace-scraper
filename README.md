@@ -1,6 +1,6 @@
 # Prace.cz Scraper
 
-Extract structured data from [prace.cz](https://prace.cz) — prace.cz — one of Czech Republic's largest job boards — and extract structured job listings including titles, companies, locations, salary ranges, employment types, education requirements, and full HTML descriptions. Incremental mode detects new and changed listings automatically.
+Extract structured job listings from [prace.cz](https://prace.cz) — one of Czech Republic's largest job boards. Get titles, companies, locations, salary ranges, employment types, education requirements, and full HTML descriptions. Incremental mode detects new and changed listings automatically.
 
 **[Prace.cz Scraper on Apify →](https://apify.com/blackfalcondata/prace-scraper?fpr=1h3gvi)**
 
@@ -165,8 +165,8 @@ Pay only for what you extract. No subscription required — Apify's free $5 cred
 
 | Event | Price (USD) |
 | --- | --- |
-| Actor Start | $0.02 |
-| Result | $0.002 |
+| Actor Start | $0.005 |
+| Result | $0.0011 |
 
 See the [actor on Apify](https://apify.com/blackfalcondata/prace-scraper?fpr=1h3gvi) for current pricing.
 
